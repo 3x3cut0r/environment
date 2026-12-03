@@ -61,6 +61,15 @@ end, { desc = "Diagnostics list" })
 vim.keymap.set("n", "[d", vim.diagnostic.goto_prev, { desc = "Previous diagnostic" })
 vim.keymap.set("n", "]d", vim.diagnostic.goto_next, { desc = "Next diagnostic" })
 
+-- Diffview
+-- Defaults:
+-- none
+
+vim.keymap.set("n", "<leader>gv", "<cmd>DiffviewOpen<cr>", { desc = "Diffview: Open" })
+vim.keymap.set("n", "<leader>gV", "<cmd>DiffviewFileHistory %<cr>", { desc = "Diffview: File history" })
+vim.keymap.set("n", "<leader>gh", "<cmd>DiffviewFileHistory<cr>", { desc = "Diffview: Repo history" })
+vim.keymap.set("n", "<leader>gc", "<cmd>DiffviewClose<cr>", { desc = "Diffview: Close" })
+
 -- LSP
 -- Defaults:
 -- none

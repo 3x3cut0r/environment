@@ -9,6 +9,7 @@ return {
         flavour = "mocha",
         integrations = {
           bufferline = true,
+          diffview = true,
           lualine = true,
           neotree = true,
           render_markdown = true,

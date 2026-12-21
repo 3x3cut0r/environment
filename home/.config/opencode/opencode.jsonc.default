@@ -1,27 +1,26 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "opencode-go/glm-5.3",
-  "small_model": "opencode-go/deepseek-v4.1-flash",
+  "model": "openai/gpt-6.3-astra",
+  "small_model": "openai/gpt-6-luna",
   "default_agent": "build",
   "subagent_depth": 2,
   "agent": {
-    "build": { "model": "opencode-go/glm-5.3", "variant": "high" },
-    "plan": { "model": "opencode-go/glm-5.3", "variant": "high" },
-    "explore": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "low" },
-    "general": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "low" },
-    "code-reviewer": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "high" },
-    "debugger": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "high" },
-    "log-analyzer": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "low" },
-    "test-runner": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "low" },
-    "docs-writer": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "low" },
-    "security-auditor": { "model": "opencode-go/glm-5.3", "variant": "high" }
+    "build": { "model": "openai/gpt-6.3-astra", "variant": "high" },
+    "plan": { "model": "openai/gpt-6.3-astra", "variant": "high" },
+    "explore": { "model": "openai/gpt-6-luna", "variant": "low" },
+    "general": { "model": "openai/gpt-6.2-sol", "variant": "medium" },
+    "code-reviewer": { "model": "openai/gpt-6.2-sol", "variant": "high" },
+    "debugger": { "model": "openai/gpt-6.2-sol", "variant": "high" },
+    "log-analyzer": { "model": "openai/gpt-6-luna", "variant": "low" },
+    "test-runner": { "model": "openai/gpt-6-luna", "variant": "low" },
+    "docs-writer": { "model": "openai/gpt-6.1-terra", "variant": "low" },
+    "security-auditor": { "model": "openai/gpt-6.3-astra", "variant": "high" }
   },
   "permission": {
     "*": "deny",
     // MCP tool IDs are "<server>_<tool>", so every MCP server needs its own allow rule here.
     "byterover_*": "allow",
     "context7_*": "allow",
-    "fusion360_*": "allow",
     "n8n_*": "allow",
     "read": {
       "*": "allow",
@@ -165,12 +164,6 @@
       "headers": {
         "CONTEXT7_API_KEY": "{env:CONTEXT7_API_KEY}"
       }
-    },
-    "fusion360": {
-      "type": "remote",
-      "url": "http://127.0.0.1:27182/mcp",
-      "enabled": false,
-      "oauth": false
     },
     "n8n": {
       "type": "remote",

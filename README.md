@@ -69,7 +69,7 @@ This repository provides a setup script that performs fundamental shell customiz
 │   │   │   │   └── test.md          # Run tests or static checks with framework detection
 │   │   │   ├── skills/              # Custom skill definitions (one folder per skill)
 │   │   │   ├── opencode.jsonc.anthropic # Anthropic profile configuration
-│   │   │   ├── opencode.jsonc.default # Default profile configuration (OpenCode Go primary)
+│   │   │   ├── opencode.jsonc.default # Default profile configuration (OpenAI Astra/Sol/Terra/Luna)
 │   │   │   ├── tui.json             # TUI keybindings
 │   │   ├── starship.toml            # Starship prompt theme configuration
 │   │   ├── tmux/                    # tmux configuration and helper scripts

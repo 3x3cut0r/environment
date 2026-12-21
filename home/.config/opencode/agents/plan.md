@@ -2,7 +2,6 @@
 description: "Analysis and planning agent without making changes. Use for research, architecture and configuration questions, and implementation plans before any edit happens."
 mode: primary
 temperature: 0.1
-steps: 64
 permission:
   list: allow
   edit: deny

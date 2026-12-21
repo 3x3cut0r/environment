@@ -3,7 +3,6 @@ description: "Primary agent for development with full tool access. Use for imple
 mode: primary
 color: error
 temperature: 0.2
-steps: 64
 permission:
   list: allow
   edit: allow

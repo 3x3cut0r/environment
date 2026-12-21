@@ -18,10 +18,11 @@
   },
   "permission": {
     "*": "deny",
-    // MCP tool IDs are "<server>_<tool>", so every MCP server needs its own allow rule here.
+    // MCP tool IDs are "<server>_<tool>", so each server needs an explicit permission.
     "byterover_*": "allow",
     "context7_*": "allow",
     "n8n_*": "allow",
+    "playwright_*": "ask",
     "read": {
       "*": "allow",
       "**/.ssh": "deny",
@@ -149,6 +150,16 @@
     }
   },
   "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@playwright/mcp@0.0.88",
+        "--isolated"
+      ],
+      "enabled": true
+    },
     "byterover": {
       "type": "local",
       "command": [

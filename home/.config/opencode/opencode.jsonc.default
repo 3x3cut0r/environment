@@ -22,7 +22,7 @@
     "byterover_*": "allow",
     "context7_*": "allow",
     "n8n_*": "allow",
-    "playwright_*": "ask",
+    "playwright_*": "allow",
     "read": {
       "*": "allow",
       "**/.ssh": "deny",

@@ -41,6 +41,8 @@ This repository provides a setup script that performs fundamental shell customiz
 │   ├── .bash_profile.append         # Additional Bash profile configuration
 │   ├── .bashrc.append               # Additional Bash runtime configuration
 │   ├── .config/                     # Configuration directory for assorted tools
+│   │   ├── aerospace/               # AeroSpace tiling window manager for macOS
+│   │   │   └── aerospace.toml        # Ctrl+Option shortcuts and ten workspaces
 │   │   ├── aliases.list             # Common shell aliases to append
 │   │   ├── bat/                     # bat configuration and themes
 │   │   │   ├── config               # bat defaults (Catppuccin Mocha)
